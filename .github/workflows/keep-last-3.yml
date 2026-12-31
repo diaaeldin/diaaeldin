@@ -1,0 +1,22 @@
+name: Keep last 3 versions
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+concurrency: keep-last-3
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Save this version
+        run: |
+          TAG="backup-$(date -u +%Y%m%d-%H%M%S)"
+          gh release create "$TAG" --target "$GITHUB_SHA" --title "$TAG" --notes "Automatic copy of commit $GITHUB_SHA"
+      - name: Remove copies older than the last 3
+        run: |
+          gh release list --limit 100 --json tagName --jq '[.[].tagName | select(startswith("backup-"))] | sort | reverse | .[3:][]' |
+          while read -r tag; do gh release delete "$tag" --yes --cleanup-tag; done

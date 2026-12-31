@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Diaa Eldin: automation, data and AI for business operations">
+<rect width="1200" height="300" fill="#0b1f2a"/>
+<g fill="none" stroke="#2f6f7e" stroke-width="2"><path d="M800 80H880V150H960M800 150H960M800 220H880V150M1020 150H1090"/></g>
+<g fill="#123644" stroke="#5fd0c5" stroke-width="2"><rect x="740" y="60" width="60" height="40" rx="8"/><rect x="740" y="130" width="60" height="40" rx="8"/><rect x="740" y="200" width="60" height="40" rx="8"/><rect x="960" y="120" width="60" height="60" rx="12"/></g>
+<circle cx="1110" cy="150" r="20" fill="#5fd0c5"/><path d="M1101 150l6 7 12-14" fill="none" stroke="#0b1f2a" stroke-width="4"/>
+<text x="70" y="140" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="60" font-weight="700" fill="#fff">Diaa Eldin</text>
+<text x="72" y="190" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="26" fill="#a9dcd7">Automation, data and AI for business operations</text>
+</svg>
