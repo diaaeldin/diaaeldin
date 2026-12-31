@@ -10,6 +10,9 @@ Ich begann 2012 im digitalen Marketing und E-Commerce und half, mehrere frühe a
 
 ## Stationen
 
+**Die Anfänge des Webs** (Ausgangspunkt)<br>
+Angefangen in der Zeit von Paid-to-Click-Programmen (PTC), kostenlosen Foren und kostenlosem Webhosting, mit dem Aufbau von Online-Communitys und Einnahmen aus Inhalten über Google AdSense.
+
 **Softwareentwicklung** (2012 bis 2015)<br>
 Entwicklung arabischer WordPress-Plugins im Projekt Hololy (حلولي) sowie von Blogger-Themes.
 

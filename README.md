@@ -10,6 +10,9 @@ I started in 2012 in digital marketing and e-commerce, helping to found and run 
 
 ## Career highlights
 
+**The early web** (Where it began)<br>
+Started in the days of paid-to-click (PTC) programs, free forums and free web hosting, creating online communities and earning from content through Google AdSense.
+
 **Software development** (2012 to 2015)<br>
 Developed Arabic plugins for WordPress through the Hololy (حلولي) project, and built Blogger themes.
 

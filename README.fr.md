@@ -10,6 +10,9 @@ J'ai commencé en 2012 dans le marketing numérique et l'e-commerce, en particip
 
 ## Étapes marquantes
 
+**Les débuts du web** (Point de départ)<br>
+Mes débuts remontent à l'époque des programmes de clics rémunérés (PTC), des forums gratuits et de l'hébergement gratuit, avec la création de communautés en ligne et des revenus de contenu grâce à Google AdSense.
+
 **Développement logiciel** (2012 à 2015)<br>
 Développement d'extensions arabes pour WordPress avec le projet Hololy (حلولي) et de thèmes Blogger.
 
