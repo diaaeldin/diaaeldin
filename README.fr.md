@@ -18,7 +18,7 @@ Je transforme les tâches répétitives des entreprises en systèmes autonomes :
 
 ## Projets choisis
 
-- **[Portfolio](https://diaa-eldin.cv-diaa.workers.dev/fr/)**: Un exemple interactif de rapprochement et ce que j'automatise
+- **[Démo d'espace d'équipe](https://diaa-eldin.cv-diaa.workers.dev/)**: Alternative interactive à Notion, avec données fictives
 - **[Démo de rapprochement des paiements](https://github.com/diaaeldin/payment-reconciliation-demo)**: Outil Python fonctionnel, avec tests et données fictives
 - **[Digital Business](https://digital-business.me)**: Thème et extension WordPress sur mesure, avec rapports pour les partenaires
 - **[Nqdr](https://nqdr.net)**: Site de services d'impression 3D, CNC et laser, avec formulaires et administration

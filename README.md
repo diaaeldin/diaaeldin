@@ -18,7 +18,7 @@ I turn repetitive company work into systems that run by themselves: finance repo
 
 ## Selected work
 
-- **[Portfolio](https://diaa-eldin.cv-diaa.workers.dev/)**: Try a live reconciliation example and see what I automate
+- **[Team workspace demo](https://diaa-eldin.cv-diaa.workers.dev/)**: Interactive Notion replacement for a production team, with invented data
 - **[Payment reconciliation demo](https://github.com/diaaeldin/payment-reconciliation-demo)**: Working Python tool with tests and synthetic data
 - **[Digital Business](https://digital-business.me)**: Custom WordPress theme and plugin, with partner performance reports
 - **[Nqdr](https://nqdr.net)**: Website for 3D printing, CNC and laser services, with request forms and an admin panel

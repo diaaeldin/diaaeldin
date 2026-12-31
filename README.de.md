@@ -18,7 +18,7 @@ Ich mache aus wiederkehrender Büroarbeit Systeme, die von selbst laufen: Finanz
 
 ## Ausgewählte Projekte
 
-- **[Portfolio](https://diaa-eldin.cv-diaa.workers.dev/de/)**: Ein interaktives Beispiel zum Abgleich und was ich automatisiere
+- **[Demo: Team-Arbeitsbereich](https://diaa-eldin.cv-diaa.workers.dev/)**: Interaktiver Notion-Ersatz mit erfundenen Daten
 - **[Demo zum Zahlungsabgleich](https://github.com/diaaeldin/payment-reconciliation-demo)**: Lauffähiges Python-Werkzeug mit Tests und synthetischen Daten
 - **[Digital Business](https://digital-business.me)**: Eigenes WordPress-Theme und Plugin mit Berichten für Partner
 - **[Nqdr](https://nqdr.net)**: Website für 3D-Druck, CNC und Laser mit Anfrageformularen und Verwaltung
