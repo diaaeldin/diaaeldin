@@ -2,48 +2,63 @@
 
 **English** · [العربية](README.ar.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-# Hi, I'm Diaa Eldin
+# Diaa Eldin Sabry
 
-I solve the operational problems that slow companies down: scattered data, manual work, late reports and tools that don't talk to each other. Here is what I have worked on, by field.
+**AI Transformation | Data Engineering | Business Process Automation | Building digital products since 2012**
 
-### Finance and payments
+I started in 2012 in digital marketing and e-commerce, helping to found and run several early Arabic websites in the field. From there I moved into software development, data engineering, business automation and artificial intelligence.
 
-**The problem:** Large volumes of payment and sales data arrived from many platforms and were compared by hand.
+## Career highlights
 
-**What we did:** Automated the collection, built the month-end reconciliation and a finance dashboard, and gave the team a browser extension that downloads the files.
+**Software development** (2012 to 2015)<br>
+Developed Arabic plugins for WordPress through the Hololy (حلولي) project, and built Blogger themes.
 
-### Data and reporting
+**Robotic process automation (RPA)**<br>
+Automated data entry and web data extraction with tools such as iMacros, before modern automation platforms became common.
 
-**The problem:** There were so many tables that nobody was sure which number was right, and unusual refunds or duplicate payments were easy to miss.
+**LegalTech** (Kuwait)<br>
+Helped build a simulator for cases and courts, based on electronic archiving, OCR and Arabic legal text processing.
 
-**What we did:** Mapped the data sources, defined which ones to use, and scheduled checks with daily and weekly summaries.
+**Digitization and Arabic NLP** (2017 to 2019)<br>
+Contributed to indexing more than 10,000 e-books in Al-Maktaba Al-Shamela projects, when Arabic language processing still faced major challenges.
 
-### Health and beauty commerce
+**Data engineering** (Since 2020)<br>
+Develop and run an Arabic platform that collects and indexes company data in Saudi Arabia.
 
-**The problem:** Doctors' recommendations and the products patients needed were disconnected.
+**E-commerce price intelligence** (Saudi Arabia)<br>
+Managed a price comparison app and connected more than 15 product sources through automated data pipelines that refreshed prices several times a day.
 
-**What we did:** Launched a web platform and a mobile app that connect them, with orders fulfilled by licensed partner pharmacies.
+**Artificial intelligence and LLMs**<br>
+Took part in Arabic language model projects and the Falcon project, and won three technology hackathons.
 
-### Documents and onboarding
+**Digital marketing and growth**<br>
+Reached top positions in affiliate marketing programs for five consecutive years, and built and managed media platforms and online communities.
 
-**The problem:** Staff retyped registration documents into spreadsheets.
+**Entrepreneurship**<br>
+Invested in and acquired digital assets, launched online, media and industrial ventures, and was an early adopter of 3D printing in Egypt.
 
-**What we did:** Designed a workflow in which AI reads the documents and fills the sheet for a person to review.
+## Recent enterprise work
 
-### Team operations
+| Challenge | Solution |
+| --- | --- |
+| High-volume payment and sales data from many platforms | Automated data ingestion, month-end reconciliation and a finance dashboard |
+| Many tables and no agreed source of truth | Data mapping, metric definitions and scheduled anomaly checks |
+| Doctors' recommendations disconnected from products | A web platform and a mobile app, with fulfilment by licensed partner pharmacies |
+| Registration documents retyped by hand | An intelligent document processing workflow with human review |
+| Client handovers spread across several tools | Customer journey analysis and a prototype with one shared record and automatic escalation |
 
-**The problem:** Client handovers and project updates were spread across several tools, and work went quiet without anyone noticing.
+## Focus today
 
-**What we did:** Analysed the full client journey and prototyped one shared record, clear handovers and automatic escalation.
+AI transformation, integrated enterprise systems, process automation, and technology that produces measurable commercial and operational results.
 
-### Automation reliability
+## Tech stack
 
-**The problem:** Failed jobs were discovered by users.
+`Python` `JavaScript` `SQL` `PHP` `WordPress` `n8n` `Windmill` `Metabase` `Playwright` `OCR` `Arabic NLP` `LLMs` `Chrome Extensions`
 
-**What we did:** Set up health checks and alerts that report only real problems.
+---
 
-### Tools
+My journey did not begin with generative AI. It began when solutions were built from scratch, and every problem called for research, experimentation and invention.
 
-`Python` `JavaScript` `SQL` `PHP` `n8n` `Windmill` `Metabase` `Chrome Extensions` `Playwright` `LLM integrations`
+Modern technology can compress years of work into hours. It cannot compress the years of experience it takes to understand problems, engineer solutions and turn ideas into successful projects.
 
-<sub>Project code is private because it belongs to working businesses. I build with AI coding tools, and I test and review what I deliver.</sub>
+<sub>That's what I can remember for now 🙂</sub>

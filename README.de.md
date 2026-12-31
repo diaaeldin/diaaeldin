@@ -2,48 +2,63 @@
 
 [English](README.md) · [العربية](README.ar.md) · [Français](README.fr.md) · **Deutsch**
 
-# Hallo, ich bin Diaa Eldin
+# Diaa Eldin Sabry
 
-Ich löse betriebliche Probleme, die Unternehmen bremsen: verstreute Daten, Handarbeit, späte Berichte und Werkzeuge, die nicht zusammenarbeiten. Hier meine Arbeit nach Bereichen.
+**KI-Transformation | Data Engineering | Prozessautomatisierung | Digitale Produkte seit 2012**
 
-### Finanzen und Zahlungen
+Ich begann 2012 im digitalen Marketing und E-Commerce und half, mehrere frühe arabische Websites in diesem Bereich aufzubauen und zu führen. Danach kamen Softwareentwicklung, Data Engineering, Automatisierung und künstliche Intelligenz hinzu.
 
-**Das Problem:** Große Mengen an Zahlungs- und Verkaufsdaten kamen von vielen Plattformen und wurden von Hand verglichen.
+## Stationen
 
-**Was wir getan haben:** Sammlung automatisiert, Monatsabgleich und Finanz-Dashboard gebaut, dazu eine Browser-Erweiterung zum Herunterladen der Dateien.
+**Softwareentwicklung** (2012 bis 2015)<br>
+Entwicklung arabischer WordPress-Plugins im Projekt Hololy (حلولي) sowie von Blogger-Themes.
 
-### Daten und Berichte
+**Robotic Process Automation (RPA)**<br>
+Automatisierte Dateneingabe und Datenextraktion mit Werkzeugen wie iMacros, bevor moderne Automatisierungsplattformen verbreitet waren.
 
-**Das Problem:** Bei so vielen Tabellen war unklar, welche Zahl stimmt. Ungewöhnliche Erstattungen oder doppelte Zahlungen wurden leicht übersehen.
+**LegalTech** (Kuwait)<br>
+Mitarbeit an einem Simulator für Fälle und Gerichte, basierend auf elektronischer Archivierung, OCR und der Verarbeitung arabischer Rechtstexte.
 
-**Was wir getan haben:** Datenquellen dokumentiert, die richtigen festgelegt und Prüfungen mit täglichen und wöchentlichen Zusammenfassungen eingeplant.
+**Digitalisierung und arabisches NLP** (2017 bis 2019)<br>
+Beitrag zur Indexierung von mehr als 10.000 E-Books in Projekten der Al-Maktaba Al-Shamela, als die Verarbeitung der arabischen Sprache noch vor großen Hürden stand.
 
-### Handel für Gesundheit und Schönheit
+**Data Engineering** (Seit 2020)<br>
+Entwicklung und Betrieb einer arabischen Plattform, die Unternehmensdaten in Saudi-Arabien sammelt und indexiert.
 
-**Das Problem:** Ärztliche Empfehlungen und die benötigten Produkte waren nicht verbunden.
+**Preisanalyse im E-Commerce** (Saudi-Arabien)<br>
+Leitung einer App für Preisvergleiche und Anbindung von mehr als 15 Produktquellen über automatisierte Datenpipelines mit mehreren Aktualisierungen pro Tag.
 
-**Was wir getan haben:** Webplattform und mobile App gestartet, die beides verbinden. Lizenzierte Partnerapotheken erfüllen die Bestellungen.
+**Künstliche Intelligenz und LLMs**<br>
+Mitarbeit an arabischen Sprachmodellen und am Projekt Falcon sowie Siege bei drei Hackathons.
 
-### Dokumente und Aufnahme
+**Digitales Marketing und Wachstum**<br>
+Spitzenplätze in Affiliate-Programmen in fünf aufeinanderfolgenden Jahren sowie Aufbau und Leitung von Medienplattformen und Online-Communitys.
 
-**Das Problem:** Mitarbeitende tippten Registrierungsdokumente in Tabellen ab.
+**Unternehmertum**<br>
+Investition in digitale Vermögenswerte und deren Übernahme, Start von Online-, Medien- und Industrieprojekten sowie früher Einsatz von 3D-Druck in Ägypten.
 
-**Was wir getan haben:** Einen Ablauf entworfen, in dem KI die Dokumente liest und die Tabelle zur Prüfung füllt.
+## Aktuelle Arbeit in Unternehmen
 
-### Teamabläufe
+| Herausforderung | Lösung |
+| --- | --- |
+| Große Mengen an Zahlungs- und Verkaufsdaten von vielen Plattformen | Automatisierte Datenübernahme, Monatsabgleich und Finanz-Dashboard |
+| Viele Tabellen ohne verlässliche Referenz | Datenlandkarte, definierte Kennzahlen und geplante Anomalieprüfungen |
+| Ärztliche Empfehlungen getrennt von Produkten | Webplattform und mobile App, Lieferung über lizenzierte Partnerapotheken |
+| Registrierungsdokumente von Hand abgetippt | Intelligente Dokumentenverarbeitung mit menschlicher Prüfung |
+| Kundenübergaben auf viele Werkzeuge verteilt | Analyse der Kundenreise und Prototyp mit einem Datensatz und automatischer Eskalation |
 
-**Das Problem:** Kundenübergaben und Projektstände waren auf viele Werkzeuge verteilt, und Stillstand fiel niemandem auf.
+## Schwerpunkte heute
 
-**Was wir getan haben:** Die gesamte Kundenreise analysiert und einen Prototyp mit gemeinsamem Datensatz, klaren Übergaben und automatischer Eskalation gebaut.
+KI-Transformation, integrierte Unternehmenssysteme, Prozessautomatisierung und Technologie, die messbare geschäftliche und betriebliche Ergebnisse liefert.
 
-### Zuverlässige Automatisierung
+## Technologien
 
-**Das Problem:** Fehlgeschlagene Jobs fielen erst den Nutzern auf.
+`Python` `JavaScript` `SQL` `PHP` `WordPress` `n8n` `Windmill` `Metabase` `Playwright` `OCR` `Arabic NLP` `LLMs` `Chrome Extensions`
 
-**Was wir getan haben:** Prüfungen und Meldungen eingerichtet, die nur echte Probleme melden.
+---
 
-### Werkzeuge
+Mein Weg begann nicht mit generativer KI. Er begann in einer Zeit, in der Lösungen von Grund auf gebaut wurden und jedes Problem Recherche, Experimente und Erfindergeist verlangte.
 
-`Python` `JavaScript` `SQL` `PHP` `n8n` `Windmill` `Metabase` `Chrome Extensions` `Playwright` `LLM integrations`
+Moderne Technologie kann Jahre an Arbeit auf Stunden verkürzen. Die jahrelange Erfahrung, Probleme zu verstehen, Lösungen zu entwickeln und Ideen in erfolgreiche Projekte zu verwandeln, verkürzt sie nicht.
 
-<sub>Der Projektcode ist privat, weil er aktiven Unternehmen gehört. Ich entwickle mit KI-Programmierwerkzeugen und teste und prüfe, was ich liefere.</sub>
+<sub>Das ist alles, woran ich mich gerade erinnere 🙂</sub>
