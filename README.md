@@ -4,32 +4,46 @@
 
 # Hi, I'm Diaa Eldin
 
-I turn repetitive company work into systems that run by themselves: finance reports, document processing, monitoring, AI assistants and fast websites. I work in Arabic and English contexts, mainly for businesses in Egypt and Saudi Arabia.
+I solve the operational problems that slow companies down: scattered data, manual work, late reports and tools that don't talk to each other. Here is what I have worked on, by field.
 
-## Problems I solve
+### Finance and payments
 
-| Problem | What I build |
-| --- | --- |
-| Month-end close takes days | Collect files from every source, reconcile them and flag the differences |
-| Staff retype data from documents | AI reads the document, fills the sheet, and a person approves it |
-| Failures are noticed too late | Monitoring that sends an alert only when something needs action |
-| Nobody trusts the numbers | Mapped data sources, clear definitions and dashboards |
-| The website is slow and hard to edit | Custom WordPress or PHP build with a simple control panel |
+**The problem:** Large volumes of payment and sales data arrived from many platforms and were compared by hand.
 
-## Selected work
+**What we did:** Automated the collection, built the month-end reconciliation and a finance dashboard, and gave the team a browser extension that downloads the files.
 
-- **[Team workspace demo](https://diaa-eldin.cv-diaa.workers.dev/)**: Interactive Notion replacement for a production team, with invented data
-- **[Payment reconciliation demo](https://github.com/diaaeldin/payment-reconciliation-demo)**: Working Python tool with tests and synthetic data
-- **[Digital Business](https://digital-business.me)**: Custom WordPress theme and plugin, with partner performance reports
-- **[Nqdr](https://nqdr.net)**: Website for 3D printing, CNC and laser services, with request forms and an admin panel
-- **[Al Hout](https://alhout.net)**: AI services brand: 3D promo film rendered from code, and its landing page
+### Data and reporting
 
-## Tools
+**The problem:** There were so many tables that nobody was sure which number was right, and unusual refunds or duplicate payments were easy to miss.
 
-`Python` `JavaScript` `PHP` `SQL` `n8n` `Windmill` `Metabase` `WordPress` `Chrome Extensions` `Playwright` `OpenRouter` `Telegram Bots`
+**What we did:** Mapped the data sources, defined which ones to use, and scheduled checks with daily and weekly summaries.
 
-## Contact
+### Health and beauty commerce
 
-Have a process that eats your team's time? Reach me through [digital-business.me](https://digital-business.me) or [alhout.net](https://alhout.net).
+**The problem:** Doctors' recommendations and the products patients needed were disconnected.
 
-<sub>I build with AI coding tools, and I test and review what I deliver. Client and employer code stays private.</sub>
+**What we did:** Launched a web platform and a mobile app that connect them, with orders fulfilled by licensed partner pharmacies.
+
+### Documents and onboarding
+
+**The problem:** Staff retyped registration documents into spreadsheets.
+
+**What we did:** Designed a workflow in which AI reads the documents and fills the sheet for a person to review.
+
+### Team operations
+
+**The problem:** Client handovers and project updates were spread across several tools, and work went quiet without anyone noticing.
+
+**What we did:** Analysed the full client journey and prototyped one shared record, clear handovers and automatic escalation.
+
+### Automation reliability
+
+**The problem:** Failed jobs were discovered by users.
+
+**What we did:** Set up health checks and alerts that report only real problems.
+
+### Tools
+
+`Python` `JavaScript` `SQL` `PHP` `n8n` `Windmill` `Metabase` `Chrome Extensions` `Playwright` `LLM integrations`
+
+<sub>Project code is private because it belongs to working businesses. I build with AI coding tools, and I test and review what I deliver.</sub>

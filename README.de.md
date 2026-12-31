@@ -4,32 +4,46 @@
 
 # Hallo, ich bin Diaa Eldin
 
-Ich mache aus wiederkehrender Büroarbeit Systeme, die von selbst laufen: Finanzberichte, Dokumentenverarbeitung, Monitoring, KI-Assistenten und schnelle Websites. Ich arbeite auf Arabisch und Englisch, vor allem für Unternehmen in Ägypten und Saudi-Arabien.
+Ich löse betriebliche Probleme, die Unternehmen bremsen: verstreute Daten, Handarbeit, späte Berichte und Werkzeuge, die nicht zusammenarbeiten. Hier meine Arbeit nach Bereichen.
 
-## Probleme, die ich löse
+### Finanzen und Zahlungen
 
-| Problem | Meine Lösung |
-| --- | --- |
-| Der Monatsabschluss dauert Tage | Dateien aus allen Quellen sammeln, abgleichen und Abweichungen markieren |
-| Mitarbeitende tippen Dokumente ab | KI liest das Dokument und füllt die Tabelle, ein Mensch gibt sie frei |
-| Ausfälle fallen zu spät auf | Monitoring, das nur bei Handlungsbedarf meldet |
-| Niemand vertraut den Zahlen | Dokumentierte Datenquellen, klare Definitionen und Dashboards |
-| Die Website ist langsam und schwer zu pflegen | Individuelles WordPress oder PHP mit einfacher Verwaltung |
+**Das Problem:** Große Mengen an Zahlungs- und Verkaufsdaten kamen von vielen Plattformen und wurden von Hand verglichen.
 
-## Ausgewählte Projekte
+**Was wir getan haben:** Sammlung automatisiert, Monatsabgleich und Finanz-Dashboard gebaut, dazu eine Browser-Erweiterung zum Herunterladen der Dateien.
 
-- **[Demo: Team-Arbeitsbereich](https://diaa-eldin.cv-diaa.workers.dev/)**: Interaktiver Notion-Ersatz mit erfundenen Daten
-- **[Demo zum Zahlungsabgleich](https://github.com/diaaeldin/payment-reconciliation-demo)**: Lauffähiges Python-Werkzeug mit Tests und synthetischen Daten
-- **[Digital Business](https://digital-business.me)**: Eigenes WordPress-Theme und Plugin mit Berichten für Partner
-- **[Nqdr](https://nqdr.net)**: Website für 3D-Druck, CNC und Laser mit Anfrageformularen und Verwaltung
-- **[Al Hout](https://alhout.net)**: Marke für KI-Dienste: per Code gerenderter 3D-Film und Landingpage
+### Daten und Berichte
 
-## Werkzeuge
+**Das Problem:** Bei so vielen Tabellen war unklar, welche Zahl stimmt. Ungewöhnliche Erstattungen oder doppelte Zahlungen wurden leicht übersehen.
 
-`Python` `JavaScript` `PHP` `SQL` `n8n` `Windmill` `Metabase` `WordPress` `Chrome Extensions` `Playwright` `OpenRouter` `Telegram Bots`
+**Was wir getan haben:** Datenquellen dokumentiert, die richtigen festgelegt und Prüfungen mit täglichen und wöchentlichen Zusammenfassungen eingeplant.
 
-## Kontakt
+### Handel für Gesundheit und Schönheit
 
-Ein Prozess kostet Ihr Team zu viel Zeit? Schreiben Sie mir über [digital-business.me](https://digital-business.me) oder [alhout.net](https://alhout.net).
+**Das Problem:** Ärztliche Empfehlungen und die benötigten Produkte waren nicht verbunden.
 
-<sub>Ich entwickle mit KI-Programmierwerkzeugen und teste und prüfe, was ich liefere. Code von Kunden und Arbeitgeber bleibt privat.</sub>
+**Was wir getan haben:** Webplattform und mobile App gestartet, die beides verbinden. Lizenzierte Partnerapotheken erfüllen die Bestellungen.
+
+### Dokumente und Aufnahme
+
+**Das Problem:** Mitarbeitende tippten Registrierungsdokumente in Tabellen ab.
+
+**Was wir getan haben:** Einen Ablauf entworfen, in dem KI die Dokumente liest und die Tabelle zur Prüfung füllt.
+
+### Teamabläufe
+
+**Das Problem:** Kundenübergaben und Projektstände waren auf viele Werkzeuge verteilt, und Stillstand fiel niemandem auf.
+
+**Was wir getan haben:** Die gesamte Kundenreise analysiert und einen Prototyp mit gemeinsamem Datensatz, klaren Übergaben und automatischer Eskalation gebaut.
+
+### Zuverlässige Automatisierung
+
+**Das Problem:** Fehlgeschlagene Jobs fielen erst den Nutzern auf.
+
+**Was wir getan haben:** Prüfungen und Meldungen eingerichtet, die nur echte Probleme melden.
+
+### Werkzeuge
+
+`Python` `JavaScript` `SQL` `PHP` `n8n` `Windmill` `Metabase` `Chrome Extensions` `Playwright` `LLM integrations`
+
+<sub>Der Projektcode ist privat, weil er aktiven Unternehmen gehört. Ich entwickle mit KI-Programmierwerkzeugen und teste und prüfe, was ich liefere.</sub>
